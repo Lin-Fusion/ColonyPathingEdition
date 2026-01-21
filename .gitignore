@@ -27,4 +27,6 @@ forge*changelog.txt
 /gradle/
 /run/
 
+wrapper/
+.DS_Store
 description.md
